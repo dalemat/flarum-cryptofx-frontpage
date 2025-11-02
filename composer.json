@@ -1,0 +1,36 @@
+{
+    "name": "cryptofx/flarum-cryptofx-frontpage",
+    "description": "Classic dense forum frontpage extension for Flarum - transforms your forum with a traditional layout",
+    "keywords": ["flarum", "extension", "theme", "frontpage", "classic", "dense", "cryptofx"],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "CryptoFX Team",
+            "homepage": "https://github.com/dalemat"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/dalemat/flarum-cryptofx-frontpage/issues",
+        "source": "https://github.com/dalemat/flarum-cryptofx-frontpage"
+    },
+    "require": {
+        "flarum/core": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CryptoFX\\Frontpage\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "CryptoFX Frontpage",
+            "category": "theme",
+            "icon": {
+                "name": "fas fa-list",
+                "backgroundColor": "#006400",
+                "color": "#fff"
+            }
+        }
+    }
+}

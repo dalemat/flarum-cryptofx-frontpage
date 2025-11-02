@@ -1,0 +1,313 @@
+// CryptoFX Frontpage Theme
+// Version: 1.0.0
+// Author: CryptoFX Team
+
+// Color Variables
+@cryptofx-green: #006400;
+@cryptofx-link: #0000EE;
+@cryptofx-visited: #551A8B;
+@cryptofx-bg: #FFFEF0;
+@cryptofx-border: #CCCCCC;
+@cryptofx-header-bg: #F5F5DC;
+
+// Reset Flarum's modern styling
+.App {
+    background: @cryptofx-bg !important;
+    font-family: Verdana, Arial, Helvetica, sans-serif !important;
+    font-size: 13px !important;
+    color: #000 !important;
+}
+
+// Hide Flarum's hero section
+.Hero {
+    display: none !important;
+}
+
+// Header
+.App-header {
+    background: @cryptofx-header-bg !important;
+    border-bottom: 2px solid @cryptofx-green !important;
+    box-shadow: none !important;
+    padding: 10px 0 !important;
+    
+    .container {
+        max-width: 100% !important;
+        padding: 0 10px !important;
+    }
+}
+
+.Header-title {
+    font-size: 22px !important;
+    font-weight: bold !important;
+    color: @cryptofx-green !important;
+    text-decoration: none !important;
+    text-align: center !important;
+    display: block !important;
+    margin: 5px 0 !important;
+}
+
+.Header-controls {
+    text-align: center !important;
+    
+    .Button {
+        background: @cryptofx-green !important;
+        color: #fff !important;
+        border: none !important;
+        padding: 6px 15px !important;
+        font-size: 12px !important;
+        
+        &:hover {
+            background: darken(@cryptofx-green, 10%) !important;
+        }
+    }
+}
+
+// Stats Bar
+.ForumStats {
+    background: #fff;
+    border: 1px solid @cryptofx-border;
+    margin: 10px;
+    padding: 8px 12px;
+    text-align: center;
+    font-size: 12px;
+    
+    .stats-welcome {
+        margin-bottom: 5px;
+        
+        a {
+            color: @cryptofx-link;
+            text-decoration: none;
+            
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+    
+    .stats-numbers {
+        color: #666;
+        
+        strong {
+            color: #000;
+        }
+    }
+}
+
+// Search Box
+.Search {
+    text-align: center;
+    margin: 10px;
+    
+    input {
+        width: 300px;
+        max-width: 90%;
+        padding: 5px 10px;
+        border: 1px solid @cryptofx-border;
+        font-size: 13px;
+        font-family: Verdana, Arial, sans-serif;
+    }
+}
+
+// Section Title
+.SectionTitle {
+    background: #fff;
+    border: 1px solid @cryptofx-border;
+    margin: 10px;
+    padding: 8px 12px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+// Category Links
+.CategoryLinks {
+    background: #fff;
+    border: 1px solid @cryptofx-border;
+    margin: 10px;
+    padding: 10px 15px;
+    line-height: 1.8;
+    
+    a {
+        color: @cryptofx-link !important;
+        text-decoration: none !important;
+        font-size: 13px;
+        
+        &:hover {
+            text-decoration: underline !important;
+        }
+        
+        &:visited {
+            color: @cryptofx-visited !important;
+        }
+    }
+}
+
+// Hide sidebar
+.IndexPage-nav {
+    display: none !important;
+}
+
+// Discussion List
+.DiscussionList {
+    background: #fff !important;
+    border: 1px solid @cryptofx-border !important;
+    margin: 10px !important;
+    padding: 15px !important;
+}
+
+.DiscussionList-header {
+    display: none !important;
+}
+
+.DiscussionListItem {
+    border: none !important;
+    border-bottom: none !important;
+    padding: 0 !important;
+    margin-bottom: 8px !important;
+    background: transparent !important;
+    
+    &:hover {
+        background: transparent !important;
+    }
+}
+
+.DiscussionListItem-content {
+    display: block !important;
+    line-height: 1.8 !important;
+}
+
+.DiscussionListItem-main {
+    display: inline !important;
+}
+
+.DiscussionListItem-title {
+    display: inline !important;
+    font-size: 13px !important;
+    font-weight: normal !important;
+    margin: 0 !important;
+    
+    &:before {
+        content: "» " !important;
+        color: #666 !important;
+    }
+    
+    a {
+        color: @cryptofx-link !important;
+        text-decoration: none !important;
+        
+        &:hover {
+            text-decoration: underline !important;
+        }
+        
+        &:visited {
+            color: @cryptofx-visited !important;
+        }
+    }
+}
+
+.DiscussionListItem-info {
+    display: block !important;
+    font-size: 11px !important;
+    color: #666 !important;
+    margin-left: 15px !important;
+    margin-top: 2px !important;
+    
+    .username {
+        color: @cryptofx-link !important;
+        font-weight: normal !important;
+    }
+}
+
+.DiscussionListItem-count {
+    display: inline !important;
+    font-size: 11px !important;
+    color: #666 !important;
+}
+
+// Hide avatars
+.Avatar {
+    display: none !important;
+}
+
+// Tags as inline text
+.TagsLabel,
+.DiscussionListItem-badges {
+    display: inline !important;
+    
+    .TagLabel,
+    .Badge {
+        background: none !important;
+        border: none !important;
+        padding: 0 !important;
+        margin: 0 2px !important;
+        color: @cryptofx-link !important;
+        font-size: 13px !important;
+        font-weight: bold !important;
+    }
+}
+
+// Footer Links
+.FooterLinks {
+    background: #fff;
+    border: 1px solid @cryptofx-border;
+    margin: 10px;
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 12px;
+    
+    a {
+        color: @cryptofx-link !important;
+        text-decoration: none !important;
+        margin: 0 10px;
+        
+        &:hover {
+            text-decoration: underline !important;
+        }
+    }
+}
+
+// Pagination
+.DiscussionList-loadMore {
+    text-align: center;
+    margin: 15px 0;
+    
+    .Button {
+        background: #fff !important;
+        border: 1px solid @cryptofx-border !important;
+        color: @cryptofx-link !important;
+        padding: 6px 15px !important;
+        
+        &:hover {
+            background: #f0f0f0 !important;
+        }
+    }
+}
+
+// Mobile Responsive
+@media (max-width: 768px) {
+    .Header-title {
+        font-size: 18px !important;
+    }
+    
+    .ForumStats,
+    .SectionTitle,
+    .CategoryLinks,
+    .DiscussionList,
+    .FooterLinks {
+        margin: 5px !important;
+        padding: 8px !important;
+    }
+    
+    .Search input {
+        width: 100% !important;
+    }
+    
+    .DiscussionListItem-info {
+        margin-left: 15px !important;
+    }
+}
+
+// Remove composer overlay
+.App-composer {
+    position: static !important;
+}

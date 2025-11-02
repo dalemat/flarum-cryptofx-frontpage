@@ -1,0 +1,6 @@
+{
+  "name": "flarum-cryptofx-frontpage",
+  "version": "1.0.0",
+  "description": "CryptoFX Frontpage extension for Flarum",
+  "private": true
+}
